@@ -1,0 +1,124 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 0 0% 3%;
+    --foreground: 0 0% 98%;
+    --card: 270 50% 5%;
+    --card-foreground: 0 0% 98%;
+    --popover: 270 50% 5%;
+    --popover-foreground: 0 0% 98%;
+    --primary: 271 91% 65%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 330 81% 60%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 270 30% 12%;
+    --muted-foreground: 270 20% 60%;
+    --accent: 270 30% 12%;
+    --accent-foreground: 0 0% 98%;
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+    --border: 270 30% 18%;
+    --input: 270 30% 12%;
+    --ring: 271 91% 65%;
+    --radius: 0.75rem;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "rlig" 1, "calt" 1;
+    -webkit-tap-highlight-color: transparent;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .glow-purple {
+    box-shadow: 0 0 20px rgba(168, 85, 247, 0.4), 0 0 40px rgba(168, 85, 247, 0.1);
+  }
+  .glow-pink {
+    box-shadow: 0 0 20px rgba(236, 72, 153, 0.4), 0 0 40px rgba(236, 72, 153, 0.1);
+  }
+  .glow-gold {
+    box-shadow: 0 0 20px rgba(250, 204, 21, 0.5), 0 0 60px rgba(250, 204, 21, 0.2);
+  }
+  .glow-card {
+    box-shadow:
+      0 0 0 1px rgba(168, 85, 247, 0.2),
+      0 4px 30px rgba(168, 85, 247, 0.1),
+      0 20px 60px rgba(0, 0, 0, 0.5);
+  }
+  .glow-card-legendary {
+    box-shadow:
+      0 0 0 1px rgba(250, 204, 21, 0.5),
+      0 4px 30px rgba(250, 204, 21, 0.2),
+      0 20px 60px rgba(0, 0, 0, 0.5);
+  }
+  .glow-card-rare {
+    box-shadow:
+      0 0 0 1px rgba(236, 72, 153, 0.5),
+      0 4px 30px rgba(236, 72, 153, 0.2),
+      0 20px 60px rgba(0, 0, 0, 0.5);
+  }
+  .text-glow-purple {
+    text-shadow: 0 0 20px rgba(168, 85, 247, 0.8), 0 0 40px rgba(168, 85, 247, 0.4);
+  }
+  .text-glow-pink {
+    text-shadow: 0 0 20px rgba(236, 72, 153, 0.8), 0 0 40px rgba(236, 72, 153, 0.4);
+  }
+  .text-glow-gold {
+    text-shadow: 0 0 20px rgba(250, 204, 21, 0.8), 0 0 40px rgba(250, 204, 21, 0.4);
+  }
+  .shimmer-text {
+    background: linear-gradient(
+      90deg,
+      #a855f7 0%,
+      #ec4899 25%,
+      #ffffff 50%,
+      #ec4899 75%,
+      #a855f7 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shimmer 3s linear infinite;
+  }
+  .shimmer-gold {
+    background: linear-gradient(
+      90deg,
+      #fde047 0%,
+      #facc15 25%,
+      #ffffff 50%,
+      #facc15 75%,
+      #fde047 100%
+    );
+    background-size: 200% auto;
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+    background-clip: text;
+    animation: shimmer 2s linear infinite;
+  }
+  .bg-neon-grid {
+    background-image:
+      linear-gradient(rgba(168, 85, 247, 0.04) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(168, 85, 247, 0.04) 1px, transparent 1px);
+    background-size: 60px 60px;
+  }
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}
